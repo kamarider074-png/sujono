@@ -1,0 +1,836 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   COLOR VARIABLES (CERIA BALON)
+========================= */
+:root {
+  --pink: #ff6fae;
+  --pink-soft: #fff1f7;
+
+  --blue: #4fc3ff;
+  --purple: #b388ff;
+  --yellow: #ffe066;
+
+
+  --primary: var(--pink);
+  --secondary: var(--purple);
+
+  --text-dark: #1f2933;
+  --text-muted: #6b7280;
+
+  --bg-soft: #fff7fb;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   NAVBAR (STICKY + ANIMASI)
+========================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255, 111, 174, 0.15);
+  box-shadow: 0 8px 20px rgba(255,111,174,.3);
+
+
+  transition: background .4s ease, box-shadow .4s ease;
+}
+
+
+/* DEFAULT NAV TEXT (AMAN DI BACKGROUND PUTIH) */
+.brand-name,
+.nav a {
+  color: var(--text-dark);
+}
+
+
+.navbar.scrolled {
+   background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+.logo {
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  font-weight: 800;
+  font-size: larger;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-right: 8px;
+}
+
+.brand-name {
+  color: var(--text-dark);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.navbar.scrolled .brand-name,
+.navbar.scrolled .nav a {
+  color: var(--text-dark);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav a {
+  color: var(--text-dark);
+  margin-left: 24px;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width .3s ease;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  width: 100%;
+}
+
+.nav-btn {
+  background: var(--primary);
+  padding: 8px 18px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+/* =========================
+   HERO / BERANDA
+========================= */
+.hero-kfc {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 80px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255,111,174,1) 0%,
+    rgba(255,111,174,0.95) 40%,
+    rgba(255,111,174,0.85) 55%,
+    rgba(255,111,174,0.6) 65%,
+    rgba(255,111,174,0.2) 75%,
+    rgba(255,111,174,0) 85%
+  );
+}
+
+.hero-bg-photo {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      #ff6fae 0%,
+      rgba(255,111,174,0.9) 45%,
+      rgba(255,255,255,0.25) 65%,
+      rgba(255,255,255,0.05) 80%
+    ),
+    url("../assets/jono-owner.png");
+  background-size: cover;
+  background-position: right center;
+}
+
+
+  filter: blur(6px) brightness(0.9);
+  opacity: 0.25;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0,0,0,0.3) 30%,
+    rgba(0,0,0,0.7) 55%,
+    rgba(0,0,0,1) 80%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0,0,0,0.3) 30%,
+    rgba(0,0,0,0.7) 55%,
+    rgba(0,0,0,1) 80%
+  );
+}
+
+.hero-bg-photo {
+  position: absolute;
+  inset: 0;
+  background: url("/assets/owner.jpg") center right / contain no-repeat;
+  z-index: 0;
+  opacity: 1;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,0.2) 35%,
+    rgba(0,0,0,0.6) 55%,
+    rgba(0,0,0,1) 75%
+  );
+}
+
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* NAVBAR KONTRAS SAAT DI HERO */
+.hero-kfc {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  z-index: 1;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-kfc .brand-name,
+.hero-kfc .nav a {
+  color: #fff;
+}
+
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-badge {
+  background: var(--yellow);
+  color: #222;
+  padding: 8px 18px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-text h1 {
+  color: #fff;
+  font-size: 3.2rem;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  color: #f5f5f5;
+  max-width: 520px;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 24px;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  padding: 14px 34px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(255,111,174,.3);
+  transition: transform .3s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+.hero-visual img {
+  max-height: 520px;
+  filter: drop-shadow(0 30px 60px rgba(0,0,0,.5));
+}
+
+
+/* =========================
+   SECTION
+========================= */
+.section {
+  padding: 80px 0;
+  border-bottom: 1px solid rgba(255, 111, 174, 0.1);
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,1),
+    rgba(255,241,247,0.6)
+  );
+}
+
+.section:last-of-type {
+  border-bottom: none;
+}
+
+.section-alt {
+  background: var(--bg-soft);
+  background: linear-gradient(
+    180deg,
+    rgba(255,241,247,0.9),
+    rgba(255,255,255,1)
+  );
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+.about-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-text h2 {
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  margin-bottom: 16px;
+  color: var(--text-muted);
+}
+
+.about-highlight {
+  background: linear-gradient(160deg, #fff, #fdf2f8);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(255,111,174,.15);
+}
+
+.about-highlight ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-highlight li {
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+.section-desc {
+  max-width: 700px;
+  margin-bottom: 40px;
+  color: var(--text-muted);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+.service-card {
+  background: linear-gradient(160deg, #fff, #fdf2f8);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(255,111,174,.12);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(255,111,174,.2);
+}
+
+.service-icon {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--text-muted);
+}
+
+
+/* =========================
+   TYPOGRAPHY REFINEMENT
+========================= */
+h1, h2 {
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 2.2rem;
+}
+
+.section p {
+  max-width: 720px;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   CARD / TESTIMONI
+========================= */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.testimonial {
+  background: linear-gradient(160deg, #fff, #f0faff);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  text-align: center;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.testimonial:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}
+
+.testimonial-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 20px;
+  border: 4px solid var(--pink);
+}
+
+.testimonial p {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.testimonial strong {
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.testimonial,
+.gallery-grid img {
+  border-radius: 22px;
+}
+
+.testimonial {
+  box-shadow: 0 12px 28px rgba(255, 111, 174, 0.12);
+}
+
+/* =========================
+   TESTIMONI
+========================= */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.testimonial-card::before {
+  content: "“";
+  font-size: 80px;
+  color: rgba(255, 111, 174, 0.15);
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-family: serif;
+}
+
+.testimonial-text {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.testimonial-author strong {
+  display: block;
+  font-size: 14px;
+}
+
+.testimonial-author span {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+
+/* =========================
+   MICRO INTERACTION
+========================= */
+.nav a:hover {
+  transform: translateY(-2px);
+}
+
+.hero-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .hero-bg-photo {
+    display: none;
+  }
+
+  .hero-kfc {
+    background: linear-gradient(
+      135deg,
+      rgba(255,111,174,.95),
+      rgba(79,195,255,.9)
+    );
+  }
+}
+@media (max-width: 900px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-text p {
+    margin: 0 auto;
+  }
+
+  .hero-bg-photo {
+    background-position: center bottom;
+    opacity: 0.35;
+    mask-image: none;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(255,111,174,.9) 0%,
+      rgba(255,111,174,.95) 70%
+    );
+  }
+}
+
+
+
+/* =========================
+   GALLERY POLISH
+========================= */
+.gallery-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.gallery-item {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(0,0,0,.08);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 50px rgba(0,0,0,.15);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-item figcaption {
+  padding: 16px;
+  font-weight: 600;
+  text-align: center;
+  background: linear-gradient(180deg, #fff, #fdf2f8);
+}
+
+/* =========================
+   LIGHTBOX (POPUP FOTO)
+========================= */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+
+.lightbox.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 16px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.6);
+}
+
+/* =========================
+   FLOATING WHATSAPP BUTTON
+========================= */
+.wa-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2000;
+
+  width: 60px;
+  height: 60px;
+  background: #25D366;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.wa-float img {
+  width: 32px;
+  height: 32px;
+}
+
+.wa-float:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 14px 35px rgba(37, 211, 102, 0.5);
+}
+
+/* TOOLTIP */
+.wa-tooltip {
+  position: absolute;
+  right: 70px;
+  background: #1f2933;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+
+  opacity: 0;
+  transform: translateX(10px);
+  pointer-events: none;
+
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+/* =========================
+   FOOTER (ALA COMPANY PROFILE)
+========================= */
+.footer {
+  background: linear-gradient(
+    160deg,
+    #1f2933,
+    #111827
+  );
+  color: #e5e7eb;
+  padding: 70px 0 0;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-logo {
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  font-weight: 800;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.footer-brand h3 {
+  margin: 0 0 12px;
+  font-size: 1.4rem;
+}
+
+.footer-brand p {
+  color: #d1d5db;
+  line-height: 1.6;
+  max-width: 360px;
+}
+
+.footer h4 {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.footer-info ul,
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-info li {
+  margin-bottom: 12px;
+  color: #d1d5db;
+}
+
+.footer-nav a {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color .3s ease, transform .3s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--pink);
+  transform: translateX(4px);
+}
+
+.footer-bottom {
+  margin-top: 50px;
+  padding: 18px 0;
+  text-align: center;
+  background: rgba(0,0,0,.35);
+  font-size: .9rem;
+  color: #9ca3af;
+}
+
+/* RESPONSIVE FOOTER */
+@media (max-width: 900px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-brand p {
+    margin: auto;
+  }
+}
+
+/* =========================
+   FINAL SECTION POLISH
+========================= */
+.section h2 {
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+
+.section .section-desc {
+  margin-bottom: 50px;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+
+.about-text p,
+.section-desc,
+.testimonial-text {
+  max-width: 640px;
+}
+
+/* =========================
+   GALLERY FINAL POLISH
+========================= */
+.gallery-item figcaption {
+  transition: background .3s ease, color .3s ease;
+}
+
+.gallery-item:hover figcaption {
+  background: linear-gradient(180deg, var(--pink-soft), #fff);
+  color: var(--text-dark);
+}
+
+/* =========================
+   GALLERY FINAL POLISH
+========================= */
+.gallery-item figcaption {
+  transition: background .3s ease, color .3s ease;
+}
+
+.gallery-item:hover figcaption {
+  background: linear-gradient(180deg, var(--pink-soft), #fff);
+  color: var(--text-dark);
+}

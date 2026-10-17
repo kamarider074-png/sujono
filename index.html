@@ -1,252 +1,525 @@
 <!doctype html>
 <html lang="id">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Jono Balon — Spesialis Dekorasi Balon</title>
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2b57">
+  <title>Jono Balon — Dekorasi Balon &amp; Event di Tulungagung</title>
+  <meta name="description" content="Jono Balon melayani dekorasi balon untuk ulang tahun, pernikahan, grand opening, baby shower, dan event spesial lainnya di Tulungagung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-<!-- FLOATING WHATSAPP BUTTON -->
+<a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+<!-- TOMBOL WHATSAPP MELAYANG -->
 <a href="https://wa.me/6282332270466?text=permisi%20pak%20saya%20ingin%20memesan%20balon%20bapak"
-   class="wa-float"
-   target="_blank"
-   aria-label="Pesan via WhatsApp">
-  <img src="assets/whatsapp.png" alt="WhatsApp">
+   class="wa-float" target="_blank" rel="noopener" aria-label="Pesan via WhatsApp">
+  <img src="assets/whatsapp.png" alt="" width="34" height="34">
   <span class="wa-tooltip">Pesan via WhatsApp</span>
 </a>
 
 <!-- NAVBAR -->
 <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-        <div class="nav-left">
-            <span class="logo">JB</span>
-            <span class="brand-name">Jono Balon</span>
+  <div class="container nav-inner">
+    <a href="#beranda" class="brand" aria-label="Jono Balon, kembali ke beranda">
+      <span class="brand-logo" aria-hidden="true">
+        <svg class="logo-mark" viewBox="0 0 32 32" focusable="false">
+          <ellipse class="lm-body" cx="16" cy="12.5" rx="8.4" ry="9.8"/>
+          <ellipse class="lm-shine" cx="12.6" cy="8.8" rx="2.1" ry="2.9"/>
+          <path class="lm-knot" d="M16 22.2l-2.2 2.9h4.4L16 22.2z"/>
+          <path class="lm-string" d="M16 27c1.6 1 1.6 2.7 0 3.7"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>Jono Balon</strong>
+        <small>Dekorasi Balon &amp; Event</small>
+      </span>
+    </a>
 
-        </div>
+    <nav class="nav" id="nav-menu" aria-label="Menu utama">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#tentang" class="nav-link">Tentang Kami</a>
+      <a href="#layanan" class="nav-link">Layanan</a>
+      <a href="#paket" class="nav-link">Paket</a>
+      <a href="#gallery" class="nav-link">Galeri</a>
+      <a href="#testimoni" class="nav-link">Testimoni</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+      <a href="https://wa.me/6282332270466?text=permisi%20pak%20saya%20ingin%20memesan%20balon%20bapak"
+         class="nav-link nav-cta-mobile" target="_blank" rel="noopener">Hubungi Kami</a>
+    </nav>
 
-        <nav class="nav">
-            <a href="#beranda">Beranda</a>
-            <a href="#tentang">Tentang Kami</a>
-            <a href="#layanan">Layanan</a>
-            <a href="#gallery">Galeri</a>
-            <a href="#testimoni">Testimoni</a>
-        </nav>
-    </div>
+    <a class="btn btn-primary btn-nav"
+       href="https://wa.me/6282332270466?text=permisi%20pak%20saya%20ingin%20memesan%20balon%20bapak"
+       target="_blank" rel="noopener">Hubungi Kami</a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Buka menu"
+            aria-controls="nav-menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
-<main>
+<main id="konten">
 
-<!-- HERO / BERANDA -->
-<section id="beranda" class="hero-kfc">
-  <div class="hero-bg-photo"></div>
-    <div class="hero-overlay"></div>
-
-    <div class="container hero-inner">
-        <div class="hero-text">
-            <h1>Bikin Acara Lebih<br>Meriah & Berkesan</h1>
-            <p>
-                Kami melayani dekorasi balon untuk ulang tahun, pernikahan,
-                grand opening, baby shower, dan berbagai event spesial lainnya.
-            </p
-        </div>
+<!-- HERO -->
+<section id="beranda" class="hero">
+  <div class="blob blob-pink" aria-hidden="true"></div>
+  <div class="blob blob-blue" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <span class="chip">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5l1.5 4 4 1.5-4 1.5L12 15.5l-1.5-4-4-1.5 4-1.5L12 4.5Z"/></svg>
+        Dekorasi balon untuk semua momen spesial
+      </span>
+      <h1>
+        <span class="h1-blue">Jono Balon</span>
+        Dekorasi yang Membuat Momen Anda <span class="h1-pink">Lebih Berkesan</span>
+      </h1>
+      <p>Kami melayani dekorasi balon untuk ulang tahun, pernikahan, grand opening, baby shower, dan berbagai event spesial lainnya.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary"
+           href="https://wa.me/6282332270466?text=permisi%20pak%20saya%20ingin%20memesan%20balon%20bapak"
+           target="_blank" rel="noopener">Pesan Sekarang</a>
+        <a class="btn btn-outline" href="#gallery">Lihat Galeri</a>
+      </div>
     </div>
+    <div class="hero-photo">
+      <img src="assets/balloon3.jpg" alt="Dekorasi balon biru, perak, dan emas oleh Jono Balon"
+           width="1040" height="780" fetchpriority="high" decoding="async">
+      <div class="hero-badge"><strong>Jono Balon</strong><span>Tulungagung</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="container features" aria-label="Keunggulan Jono Balon">
+  <div class="feature-bar">
+    <div class="feature">
+      <span class="f-icon pink" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M15.4 4.6 19.4 8.6"/><path d="M4 20l4.3-.9L19.3 8.1a2.5 2.5 0 0 0-3.5-3.5L4.9 15.7 4 20Z"/></svg></span>
+      <div><h3>Desain Kreatif</h3><p>Tampilan unik dan sesuai dengan tema acara Anda.</p></div>
+    </div>
+    <div class="feature">
+      <span class="f-icon blue" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.2 19 6v5.1c0 4.4-2.9 7.8-7 9.7-4.1-1.9-7-5.3-7-9.7V6l7-2.8Z"/><path d="m9.2 12 2 2 3.6-4"/></svg></span>
+      <div><h3>Bahan Berkualitas</h3><p>Menggunakan balon yang aman dan tahan lama.</p></div>
+    </div>
+    <div class="feature">
+      <span class="f-icon purple" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg></span>
+      <div><h3>Tepat Waktu</h3><p>Pengerjaan rapi dan selesai sesuai jadwal.</p></div>
+    </div>
+    <div class="feature">
+      <span class="f-icon green" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M3.5 11.4V4.5c0-.6.4-1 1-1h6.9L20.5 12.6 12.6 20.5 3.5 11.4Z"/><circle cx="7.8" cy="7.8" r="1.4"/></svg></span>
+      <div><h3>Harga Bersahabat</h3><p>Kualitas terbaik dengan harga yang bersahabat.</p></div>
+    </div>
+  </div>
 </section>
 
 <!-- TENTANG KAMI -->
 <section id="tentang" class="section">
-    <section id="tentang" class="section about">
   <div class="container about-inner">
-
     <div class="about-text">
-      <h2>Tentang Jono Balon</h2>
-      <p>
-        Jono Balon adalah penyedia jasa dekorasi balon yang berfokus pada
-        kreativitas, kerapian, dan kepuasan pelanggan. Kami percaya bahwa
-        dekorasi yang tepat dapat membuat sebuah acara terasa lebih hidup
-        dan berkesan.
-      </p>
-      <p>
-        Dengan pengalaman menangani berbagai jenis acara — mulai dari ulang
-        tahun, pernikahan, hingga grand opening — kami siap membantu
-        mewujudkan dekorasi balon sesuai tema, warna, dan konsep yang Anda
-        inginkan.
-      </p>
+      <span class="eyebrow">Tentang Kami</span>
+      <h2 class="section-title left">Mengenal Jono Balon</h2>
+      <p>Jono Balon adalah penyedia jasa dekorasi balon yang berfokus pada kreativitas, kerapian, dan kepuasan pelanggan. Kami percaya bahwa dekorasi yang tepat dapat membuat sebuah acara terasa lebih hidup dan berkesan.</p>
+      <p>Dengan pengalaman menangani berbagai jenis acara — mulai dari ulang tahun, pernikahan, hingga grand opening — kami siap membantu mewujudkan dekorasi balon sesuai tema, warna, dan konsep yang Anda inginkan.</p>
     </div>
-
-    <div class="about-highlight">
-      <ul>
-        <li>🎈 Dekorasi balon custom & tematik</li>
-        <li>⏱️ Pengerjaan tepat waktu</li>
-        <li>💬 Konsultasi mudah via WhatsApp</li>
-        <li>⭐ Fokus pada kepuasan pelanggan</li>
-      </ul>
-    </div>
-
+    <ul class="about-list">
+      <li>
+        <span class="li-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 15.5c3.3 0 6-2.9 6-6.5S15.3 2.5 12 2.5 6 5.4 6 9s2.7 6.5 6 6.5Z"/><path d="M12 15.5 10.6 18h2.8L12 15.5Z"/><path d="M12 18v3.5"/></svg></span>
+        Dekorasi balon custom &amp; tematik
+      </li>
+      <li>
+        <span class="li-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg></span>
+        Pengerjaan tepat waktu
+      </li>
+      <li>
+        <span class="li-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M20 15.5A1.5 1.5 0 0 1 18.5 17H9l-5 3.5V5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v10Z"/></svg></span>
+        Konsultasi mudah via WhatsApp
+      </li>
+      <li>
+        <span class="li-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.2 1 5.9L12 17.1l-5.2 2.7 1-5.9-4.3-4.2 5.9-.9L12 3.5Z"/></svg></span>
+        Fokus pada kepuasan pelanggan
+      </li>
+    </ul>
   </div>
-</section>
-
 </section>
 
 <!-- LAYANAN -->
 <section id="layanan" class="section section-alt">
   <div class="container">
-    <h2>Layanan Kami</h2>
-    <p class="section-desc">
-      Kami menyediakan berbagai layanan dekorasi balon yang dapat disesuaikan
-      dengan tema dan kebutuhan acara Anda.
-    </p>
+    <div class="section-head">
+      <span class="eyebrow">Layanan</span>
+      <h2 class="section-title">Layanan Kami</h2>
+      <p class="section-subtitle">Berbagai pilihan dekorasi balon untuk setiap momen spesial Anda.</p>
+    </div>
 
     <div class="services-grid">
-      <div class="service-card">
-        <span class="service-icon">🎉</span>
+      <article class="service-card s-pink">
+        <span class="service-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M5 20v-5.5c0-1.4 1.1-2.5 2.5-2.5h9c1.4 0 2.5 1.1 2.5 2.5V20"/><path d="M8 12v-2M16 12v-2"/><path d="M12 12V9.5"/><path d="M12 7.5c0-1 1-1.4 1-2.5 0-.6-.4-1-1-1s-1 .4-1 1c0 1.1 1 1.5 1 2.5Z"/></svg></span>
         <h3>Ulang Tahun</h3>
         <p>Dekorasi balon kreatif untuk anak maupun dewasa.</p>
-      </div>
-
-      <div class="service-card">
-        <span class="service-icon">💍</span>
+      </article>
+      <article class="service-card s-blue">
+        <span class="service-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="14.5" r="4.5"/><circle cx="15" cy="14.5" r="4.5"/><path d="M12 4.5l2.2 3h-4.4L12 4.5Z"/></svg></span>
         <h3>Pernikahan</h3>
         <p>Balon elegan untuk akad, resepsi, dan tunangan.</p>
-      </div>
-
-      <div class="service-card">
-        <span class="service-icon">🏪</span>
+      </article>
+      <article class="service-card s-purple">
+        <span class="service-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M4 10v9h16v-9"/><path d="M3.2 6.2 4.6 3h14.8l1.4 3.2"/><path d="M3.2 6.2h17.6"/><path d="M9.5 19v-5h5v5"/></svg></span>
         <h3>Grand Opening</h3>
-        <p>Balon gate & backdrop untuk pembukaan usaha.</p>
-      </div>
-
-      <div class="service-card">
-        <span class="service-icon">🎈</span>
+        <p>Balon gate &amp; backdrop untuk pembukaan usaha.</p>
+      </article>
+      <article class="service-card s-green">
+        <span class="service-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.5l1.7 4.6 4.6 1.7-4.6 1.7L12 16.1l-1.7-4.6L5.7 9.8l4.6-1.7L12 3.5Z"/><path d="M18.6 14.4l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9Z"/></svg></span>
         <h3>Custom Tema</h3>
         <p>Warna dan konsep balon sesuai keinginan Anda.</p>
-      </div>
+      </article>
     </div>
   </div>
 </section>
 
+<!-- PAKET DEKORASI (data paket ada di js/paket.js) -->
+<section id="paket" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Paket</span>
+      <h2 class="section-title">Paket Dekorasi</h2>
+      <p class="section-subtitle">Pilih paket yang sesuai dengan acara Anda, lalu tekan Lihat Detail untuk melihat foto dan fasilitasnya. Rincian isi dan harga dikonsultasikan langsung via WhatsApp.</p>
+    </div>
+    <div class="package-grid" id="package-grid"></div>
+    <noscript><p class="section-subtitle">Aktifkan JavaScript untuk melihat paket, atau hubungi kami via WhatsApp.</p></noscript>
+  </div>
+</section>
 
-<!-- SECTION: GALERI BALON -->
+<!-- GALERI -->
 <section class="section section-alt" id="gallery">
   <div class="container">
-    <h2 class="section-title">Galeri Dekorasi Balon</h2>
-    <p class="section-subtitle">
-      Beberapa hasil dekorasi balon yang telah kami kerjakan untuk berbagai acara.
-    </p>
+    <div class="section-head">
+      <span class="eyebrow">Galeri</span>
+      <h2 class="section-title">Galeri Dekorasi Balon</h2>
+      <p class="section-subtitle">Beberapa hasil dekorasi balon yang telah kami kerjakan untuk berbagai acara. Klik foto untuk memperbesar.</p>
+    </div>
 
-    <div class="gallery-grid">
-      <figure class="gallery-item">
-        <img src="assets/balloon1.jpg" alt="Dekorasi grand opening">
-        <figcaption>Dekorasi Grand Opening</figcaption>
-      </figure>
+    <div class="gallery-toolbar">
+      <div class="gallery-search">
+        <label class="sr-only" for="gallery-search">Cari dekorasi balon</label>
+        <span class="gallery-search-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></span>
+        <input type="search" id="gallery-search" class="gallery-search-input"
+               placeholder="Cari nama, kategori, atau tema dekorasi…" autocomplete="off">
+        <button type="button" class="gallery-search-clear" id="gallery-search-clear"
+                aria-label="Bersihkan pencarian" hidden>&times;</button>
+      </div>
+      <button type="button" class="fav-toggle" id="fav-toggle" aria-pressed="false">
+        <span class="fav-toggle-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.6A3.9 3.9 0 0 1 12 7.6a3.9 3.9 0 0 1 7 2.8c0 5-7 9.6-7 9.6Z"/></svg></span>
+        <span>Favorit</span>
+        <span class="fav-count" id="fav-count" hidden>0</span>
+      </button>
+    </div>
 
-      <figure class="gallery-item">
-        <img src="assets/balloon2.jpg" alt="Dekorasi acara kantor">
-        <figcaption>Dekorasi Acara Kantor</figcaption>
-      </figure>
+    <div class="gallery-filters" role="group" aria-label="Filter kategori galeri">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+      <button type="button" class="filter-btn" data-filter="ulang-tahun" aria-pressed="false">Ulang Tahun</button>
+      <button type="button" class="filter-btn" data-filter="pernikahan" aria-pressed="false">Pernikahan</button>
+      <button type="button" class="filter-btn" data-filter="grand-opening" aria-pressed="false">Grand Opening</button>
+      <button type="button" class="filter-btn" data-filter="event-sekolah" aria-pressed="false">Event Sekolah</button>
+      <button type="button" class="filter-btn" data-filter="lainnya" aria-pressed="false">Lainnya</button>
+    </div>
 
-      <figure class="gallery-item">
-        <img src="assets/balloon3.jpg" alt="Dekorasi event Sekolah">
-        <figcaption>Dekorasi Event Sekolah</figcaption>
-      </figure>
+    <p class="gallery-result" id="gallery-result" role="status" aria-live="polite"></p>
 
-      <figure class="gallery-item">
-        <img src="assets/balloon4.jpg" alt="Dekorasi ulang tahun anak">
-        <figcaption>Dekorasi Ulang Tahun</figcaption>
+    <!-- =========================================================
+         GALERI INSPIRASI DEKORASI
+         Metadata tiap foto mudah diedit di sini:
+         - data-category : salah satu dari all/ulang-tahun/pernikahan/
+                           grand-opening/event-sekolah/lainnya
+         - data-title    : judul kartu
+         - data-desc     : deskripsi singkat (ikut tercari)
+         - data-keywords : kata kunci tambahan untuk pencarian (opsional)
+         - .theme-tag    : label tema. Kosakata tema yang dipakai:
+                           Elegant Gold, Red & Gold, Green & Gold,
+                           Blue & Silver, Blush Pink, Birthday Celebration.
+                           Hanya pakai label yang benar-benar sesuai foto.
+         ========================================================= -->
+    <div class="gallery-grid" id="gallery-grid">
+      <figure class="gallery-item" data-category="grand-opening" tabindex="0" role="button"
+              data-title="Dekorasi Grand Opening"
+              data-desc="Balon gate merah dan emas untuk pembukaan toko."
+              data-keywords="gerbang gate peresmian toko anniversary merah emas gold elegan">
+        <div class="gallery-thumb">
+          <img src="assets/balloon1.jpg" alt="Balon gate merah dan emas untuk grand opening toko" loading="lazy" decoding="async">
+          <span class="zoom-hint" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        </div>
+        <figcaption>
+          <span class="cat-tag">Grand Opening</span>
+          <strong>Dekorasi Grand Opening</strong>
+          <small>Balon gate merah &amp; emas untuk pembukaan toko</small>
+          <ul class="theme-tags">
+            <li class="theme-tag">Elegant Gold</li>
+            <li class="theme-tag">Red &amp; Gold</li>
+          </ul>
+        </figcaption>
       </figure>
+      <figure class="gallery-item" data-category="lainnya" tabindex="0" role="button"
+              data-title="Dekorasi Acara Instansi"
+              data-desc="Balon arch hijau, kuning, perak, dan emas untuk acara peringatan hari jadi organisasi."
+              data-keywords="arch gapura instansi dinas organisasi hari jadi ulang tahun hijau kuning perak emas">
+        <div class="gallery-thumb">
+          <img src="assets/balloon2.jpg" alt="Balon arch hijau dan emas untuk acara peringatan organisasi" loading="lazy" decoding="async">
+          <span class="zoom-hint" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        </div>
+        <figcaption>
+          <span class="cat-tag">Lainnya</span>
+          <strong>Dekorasi Acara Instansi</strong>
+          <small>Balon arch untuk peringatan hari jadi organisasi</small>
+          <ul class="theme-tags">
+            <li class="theme-tag">Green &amp; Gold</li>
+          </ul>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-category="event-sekolah" tabindex="0" role="button"
+              data-title="Dekorasi Event Sekolah"
+              data-desc="Panggung dengan balon tiang biru, perak, dan emas untuk acara akhir tahun pelajaran sekolah."
+              data-keywords="panggung stage sekolah akhirussanah wisuda acara biru perak emas">
+        <div class="gallery-thumb">
+          <img src="assets/balloon3.jpg" alt="Panggung acara sekolah dengan balon biru, perak, dan emas" loading="lazy" decoding="async">
+          <span class="zoom-hint" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        </div>
+        <figcaption>
+          <span class="cat-tag">Event Sekolah</span>
+          <strong>Dekorasi Event Sekolah</strong>
+          <small>Panggung balon biru, perak &amp; emas</small>
+          <ul class="theme-tags">
+            <li class="theme-tag">Blue &amp; Silver</li>
+            <li class="theme-tag">Elegant Gold</li>
+          </ul>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-category="ulang-tahun" tabindex="0" role="button"
+              data-title="Dekorasi Ulang Tahun"
+              data-desc="Backdrop tematik dengan balon warna pastel dan balon melayang di langit-langit."
+              data-keywords="birthday ulang tahun anak pastel pink ungu backdrop balon melayang">
+        <div class="gallery-thumb">
+          <img src="assets/balloon4.jpg" alt="Dekorasi ulang tahun dengan balon warna-warni dan backdrop tematik" loading="lazy" decoding="async">
+          <span class="zoom-hint" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        </div>
+        <figcaption>
+          <span class="cat-tag">Ulang Tahun</span>
+          <strong>Dekorasi Ulang Tahun</strong>
+          <small>Backdrop tematik &amp; balon warna pastel</small>
+          <ul class="theme-tags">
+            <li class="theme-tag">Blush Pink</li>
+            <li class="theme-tag">Birthday Celebration</li>
+          </ul>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="gallery-empty" id="gallery-empty" role="status" hidden>
+      <span class="gallery-empty-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+      <h3 class="gallery-empty-title" id="gallery-empty-title">Belum ada dekorasi yang cocok</h3>
+      <p class="gallery-empty-text" id="gallery-empty-text">Coba ubah kata kunci atau pilih kategori lain.</p>
+      <div class="gallery-empty-actions">
+        <button type="button" class="btn btn-outline" id="gallery-empty-reset">Tampilkan semua dekorasi</button>
+        <a class="btn btn-primary" href="#kontak">Tanya via WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- TESTIMONI -->
-<section id="testimoni" class="section section-alt">
+<section id="testimoni" class="section">
   <div class="container">
-    <h2>Testimoni Pelanggan</h2>
-    <p>Apa kata pelanggan setelah menggunakan jasa Jono Balon.</p>
+    <div class="section-head">
+      <span class="eyebrow">Testimoni</span>
+      <h2 class="section-title">Testimoni Pelanggan</h2>
+      <p class="section-subtitle">Apa kata pelanggan setelah menggunakan jasa Jono Balon.</p>
+    </div>
 
     <div class="testimonial-grid">
-
       <div class="testimonial-card">
-        <p class="testimonial-text">
-          Dekorasinya rapi, balonnya awet, dan hasilnya jauh di atas ekspektasi.
-          Acara ulang tahun anak saya jadi sangat berkesan.
-        </p>
-        <div class="testimonial-author">
-          <strong>Rina A.</strong>
-          <span>Ulang Tahun Anak</span>
-        </div>
+        <div class="stars" aria-label="Penilaian 5 dari 5 bintang">★★★★★</div>
+        <p>Dekorasinya rapi, balonnya awet, dan hasilnya jauh di atas ekspektasi. Acara ulang tahun anak saya jadi sangat berkesan.</p>
+        <div class="author"><strong>Rina A.</strong><span>Ulang Tahun Anak</span></div>
       </div>
-
       <div class="testimonial-card">
-        <p class="testimonial-text">
-          Pelayanan cepat dan komunikatif. Tema balonnya sesuai dengan request.
-          Sangat direkomendasikan.
-        </p>
-        <div class="testimonial-author">
-          <strong>Budi S.</strong>
-          <span>Grand Opening</span>
-        </div>
+        <div class="stars" aria-label="Penilaian 5 dari 5 bintang">★★★★★</div>
+        <p>Pelayanan cepat dan komunikatif. Tema balonnya sesuai dengan request. Sangat direkomendasikan.</p>
+        <div class="author"><strong>Budi S.</strong><span>Grand Opening</span></div>
       </div>
-
       <div class="testimonial-card">
-        <p class="testimonial-text">
-          Timnya profesional dan hasil dekorasinya estetik.
-          Cocok untuk acara formal maupun santai.
-        </p>
-        <div class="testimonial-author">
-          <strong>Dewi L.</strong>
-          <span>Acara Kantor</span>
-        </div>
+        <div class="stars" aria-label="Penilaian 5 dari 5 bintang">★★★★★</div>
+        <p>Timnya profesional dan hasil dekorasinya estetik. Cocok untuk acara formal maupun santai.</p>
+        <div class="author"><strong>Dewi L.</strong><span>Acara Kantor</span></div>
       </div>
-
     </div>
   </div>
 </section>
 
+<!-- PEMESANAN VIA WHATSAPP (logika di js/order.js, nomor di js/config.js) -->
+<section id="pemesanan" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Pemesanan</span>
+      <h2 class="section-title">Pesan Dekorasi</h2>
+      <p class="section-subtitle">Isi formulir berikut, lalu data Anda akan disiapkan menjadi pesan WhatsApp untuk kami.</p>
+    </div>
+
+    <div class="order-wrap">
+      <div class="order-notice" role="note">
+        <span aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><path d="M12 7.8h.01"/></svg></span>
+        <p><strong>Perlu diketahui:</strong> formulir ini hanya meneruskan data ke WhatsApp. Pesanan <u>belum</u> otomatis menjadi booking yang terkonfirmasi sampai kami membalas dan menyepakati detail serta harga bersama Anda.</p>
+      </div>
+
+      <form id="order-form" class="order-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="order-nama">Nama Anda <span class="req">*</span></label>
+            <input type="text" id="order-nama" name="nama" autocomplete="name" placeholder="Contoh: Rina Anggraeni" aria-describedby="order-nama-error">
+            <p class="field-error" id="order-nama-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-telepon">Nomor WhatsApp Anda <span class="req">*</span></label>
+            <input type="tel" id="order-telepon" name="telepon" inputmode="tel" autocomplete="tel" placeholder="Contoh: 0812 3456 7890" aria-describedby="order-telepon-error">
+            <p class="field-error" id="order-telepon-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-acara">Jenis Acara <span class="req">*</span></label>
+            <select id="order-acara" name="acara" aria-describedby="order-acara-error">
+              <option value="">-- Pilih jenis acara --</option>
+              <option>Ulang Tahun</option>
+              <option>Pernikahan</option>
+              <option>Grand Opening</option>
+              <option>Event Sekolah</option>
+              <option>Lainnya</option>
+            </select>
+            <p class="field-error" id="order-acara-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-paket">Paket Dekorasi <span class="req">*</span></label>
+            <select id="order-paket" name="paket" aria-describedby="order-paket-error">
+              <option value="">-- Pilih paket --</option>
+              <option>Paket Mini</option>
+              <option>Paket Standard</option>
+              <option>Paket Premium</option>
+              <option>Paket Custom</option>
+              <option>Belum menentukan</option>
+            </select>
+            <p class="field-error" id="order-paket-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-tanggal">Tanggal Acara <span class="req">*</span></label>
+            <input type="date" id="order-tanggal" name="tanggal" aria-describedby="order-tanggal-error">
+            <p class="field-error" id="order-tanggal-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-lokasi">Lokasi Acara <span class="req">*</span></label>
+            <input type="text" id="order-lokasi" name="lokasi" autocomplete="street-address" placeholder="Nama tempat / alamat lengkap" aria-describedby="order-lokasi-error">
+            <p class="field-error" id="order-lokasi-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-tema">Tema atau Warna Dekorasi <span class="req">*</span></label>
+            <input type="text" id="order-tema" name="tema" placeholder="Contoh: Biru putih, tema Frozen" aria-describedby="order-tema-error">
+            <p class="field-error" id="order-tema-error" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="order-anggaran">Perkiraan Anggaran <span class="opt">(opsional)</span></label>
+            <input type="text" id="order-anggaran" name="anggaran" inputmode="numeric" placeholder="Contoh: 500000" aria-describedby="order-anggaran-error">
+            <p class="field-error" id="order-anggaran-error" role="alert"></p>
+          </div>
+
+          <div class="form-group full">
+            <label for="order-catatan">Catatan Tambahan <span class="opt">(opsional)</span></label>
+            <textarea id="order-catatan" name="catatan" rows="3" placeholder="Permintaan khusus, jam acara, dan lainnya" aria-describedby="order-catatan-error"></textarea>
+            <p class="field-error" id="order-catatan-error" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="order-actions">
+          <button type="submit" class="btn btn-primary btn-lg">Kirim via WhatsApp</button>
+          <button type="reset" class="btn btn-outline btn-lg">Reset</button>
+        </div>
+        <div id="order-status" class="order-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="section">
+  <div class="container">
+    <div class="contact-card">
+      <div class="contact-text">
+        <span class="eyebrow">Kontak</span>
+        <h2>Siap Mendekorasi Acara Anda?</h2>
+        <p>Konsultasikan tema, warna, dan konsep dekorasi balon Anda langsung via WhatsApp.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary"
+             href="https://wa.me/6282332270466?text=permisi%20pak%20saya%20ingin%20memesan%20balon%20bapak"
+             target="_blank" rel="noopener">Chat via WhatsApp</a>
+          <a class="btn btn-outline" href="#pemesanan">Isi Formulir Pesanan</a>
+        </div>
+      </div>
+      <ul class="contact-info">
+        <li>
+          <span class="ci-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div><strong>Lokasi</strong>Jl. Yos Sudarso GG 11 No 1, Tulungagung</div>
+        </li>
+        <li>
+          <span class="ci-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg></span>
+          <div><strong>Jam Layanan</strong>Senin – Minggu, 08.00 – 21.00</div>
+        </li>
+        <li>
+          <span class="ci-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+          <div><strong>WhatsApp</strong>0823-3227-0466</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
 <footer class="footer">
   <div class="container footer-inner">
-
-    <!-- BRAND -->
     <div class="footer-brand">
-      <div class="footer-logo">JB</div>
-      <h3>Jono Balon</h3>
-      <p>
-        Spesialis dekorasi balon untuk berbagai acara.
-        Kami siap membuat momen Anda lebih meriah dan berkesan.
-      </p>
+      <span class="brand-logo" aria-hidden="true">
+        <svg class="logo-mark" viewBox="0 0 32 32" focusable="false">
+          <ellipse class="lm-body" cx="16" cy="12.5" rx="8.4" ry="9.8"/>
+          <ellipse class="lm-shine" cx="12.6" cy="8.8" rx="2.1" ry="2.9"/>
+          <path class="lm-knot" d="M16 22.2l-2.2 2.9h4.4L16 22.2z"/>
+          <path class="lm-string" d="M16 27c1.6 1 1.6 2.7 0 3.7"/>
+        </svg>
+      </span>
+      <span class="brand-text"><strong>Jono Balon</strong><small>Dekorasi Balon &amp; Event</small></span>
     </div>
-
-    <!-- INFO -->
-    <div class="footer-info">
-      <h4>Informasi</h4>
-      <ul>
-        <li>📍 Jl. Yos Sudarso GG  11  No1 , Tulungagung</li>
-        <li>⏰ Senin – Minggu: 08.00 – 21.00</li>
-        <li>📞 WhatsApp: 0823-3227-0466</li>
-      </ul>
-    </div>
-
-    <!-- NAV -->
-    <div class="footer-nav">
-      <h4>Navigasi</h4>
-      <ul>
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#tentang">Tentang Kami</a></li>
-        <li><a href="#layanan">Layanan</a></li>
-        <li><a href="#testimoni">Testimoni</a></li>
-      </ul>
-    </div>
-
+    <nav class="footer-nav" aria-label="Menu footer">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#paket">Paket</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#pemesanan">Pesan</a>
+    </nav>
+    <p class="footer-addr">Jl. Yos Sudarso GG 11 No 1, Tulungagung · WA 0823-3227-0466</p>
   </div>
-
-  <div class="footer-bottom">
-    © 2026 Jono Balon. All rights reserved.
-  </div>
+  <div class="footer-bottom">© 2026 Jono Balon. Semua hak dilindungi.</div>
 </footer>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+<script src="js/paket.js"></script>
+<script src="js/order.js"></script>
+</body>
+</html>
